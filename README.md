@@ -2,7 +2,7 @@
 
 ### Main Notebook
 
-* **`CloudBreakerLarge.ipynb`** contains the complete code for training and testing the model.
+* **`Working_version_of_CloudBreakerLarge (1).ipynb`** contains the complete code for training and testing the model.
 
 ### Pretrained Weights
 
